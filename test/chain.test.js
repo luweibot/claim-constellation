@@ -1,0 +1,18 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { buildChatCalldata, buildReplayCalldata } from '../src/chain.js';
+
+test('buildChatCalldata encodes selector, offset, length, and padded UTF-8 bytes', () => {
+  const calldata = buildChatCalldata('hello');
+  assert.equal(calldata.slice(0, 10), '0x5277e753');
+  assert.equal(BigInt(`0x${calldata.slice(10, 74)}`), 32n);
+  assert.equal(BigInt(`0x${calldata.slice(74, 138)}`), 5n);
+  assert.equal(calldata.length, 2 + 8 + 64 + 64 + 64);
+});
+
+test('buildReplayCalldata keeps a deterministic seed in the ABI head', () => {
+  const calldata = buildReplayCalldata('hi', '0x01');
+  assert.equal(calldata.slice(0, 10), '0xdc39e370');
+  assert.equal(BigInt(`0x${calldata.slice(10, 74)}`), 64n);
+  assert.equal(calldata.slice(74, 138).endsWith('01'), true);
+});
