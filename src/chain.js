@@ -23,6 +23,11 @@ export async function fetchBounty(signal) {
   return response.json();
 }
 
+export function buildModePrompt(mode, claimId) {
+  const prefix = mode === 'jury' ? 'j' : mode === 'forge' ? 'f' : 'd';
+  return `${prefix}${claimId || '0'}`;
+}
+
 function bytesToHex(bytes) {
   return [...bytes].map((byte) => byte.toString(16).padStart(2, '0')).join('');
 }
