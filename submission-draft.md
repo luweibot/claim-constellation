@@ -24,10 +24,10 @@ No additional smart contracts were deployed; the integration is deliberately rea
 
 ## Evidence to attach manually
 
-Capture the published app with the Jury tab showing a completed ranking or the Forge/Field Test tab showing a returned ChatEVM receipt. The generated smoke-test screenshot is available at `/home/ubuntu/claimconst/poidh-bureau-screenshot.png`, but capture a fresh screenshot from the public URL before submitting.
+Completed Jury evidence is available at [poidh-bureau-jury-evidence.webp](/home/ubuntu/claimconst/poidh-bureau-jury-evidence.webp). It shows the published app after three read-only ChatEVM calls, with the completed HOLD / PASS / PASS ranking, prompts `j11010`, `j10961`, and `j10906`, and block `26,665,929`. Attach this image to the poidh claim, or capture a cleaner equivalent from the public URL if the claim form requires a different image format.
 
 ## Before submitting
 
-1. Confirm the public GitHub repository contains the source and README.
-2. Open the published app, run at least one mode, and capture the returned ChatEVM receipt.
-3. Submit the poidh claim yourself. Do not connect a wallet, sign a message, or submit a claim through an agent.
+1. **Complete:** confirm the public GitHub repository contains the source and README: https://github.com/luweibot/claim-constellation.
+2. **Complete:** run a mode on the published app and attach the completed Jury evidence or an equivalent Forge/Field Test receipt.
+3. **Still manual:** submit the poidh claim yourself. Do not connect a wallet, sign a message, or submit a claim through an agent.
