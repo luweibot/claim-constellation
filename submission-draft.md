@@ -24,7 +24,7 @@ No additional smart contracts were deployed; the integration is deliberately rea
 
 ## Evidence to attach manually
 
-Completed Jury evidence is available at [poidh-bureau-jury-evidence.webp](/home/ubuntu/claimconst/poidh-bureau-jury-evidence.webp). It shows the published app after three read-only ChatEVM calls, with the completed HOLD / PASS / PASS ranking, prompts `j11010`, `j10961`, and `j10906`, and block `26,665,929`. Attach this image to the poidh claim, or capture a cleaner equivalent from the public URL if the claim form requires a different image format.
+Completed Jury evidence is available at [poidh-bureau-jury-evidence.png](/home/ubuntu/claimconst/poidh-bureau-jury-evidence.png). It shows the published app after three read-only ChatEVM calls, with the completed HOLD / PASS / PASS ranking, prompts `j11010`, `j10961`, and `j10906`, and block `26,665,929`. Attach this image to the poidh claim, or capture a cleaner equivalent from the public URL if the claim form requires a different image format.
 
 ## Before submitting
 
