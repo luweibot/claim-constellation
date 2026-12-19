@@ -8,7 +8,7 @@ POIDH Bureau — L1 Jury, Bounty Forge, and Field Test
 
 Live app: https://claimconst-xfstcajv.manus.space
 
-GitHub source: [PASTE THE CONFIRMED PUBLIC GITHUB REPOSITORY URL]
+GitHub source: https://github.com/luweibot/claim-constellation
 
 POIDH Bureau combines three experiments around live poidh bounty #1601:
 
@@ -28,7 +28,6 @@ Capture the published app with the Jury tab showing a completed ranking or the F
 
 ## Before submitting
 
-1. Replace the GitHub placeholder with the confirmed public repository URL.
-2. Confirm the public GitHub repository contains the source and README.
-3. Open the published app, run at least one mode, and capture the returned ChatEVM receipt.
-4. Submit the poidh claim yourself. Do not connect a wallet, sign a message, or submit a claim through an agent.
+1. Confirm the public GitHub repository contains the source and README.
+2. Open the published app, run at least one mode, and capture the returned ChatEVM receipt.
+3. Submit the poidh claim yourself. Do not connect a wallet, sign a message, or submit a claim through an agent.

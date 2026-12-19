@@ -40,3 +40,4 @@ The project uses Vite + React, is fully static, and has no server or database. T
 - [poidh](https://poidh.xyz) — public bounty and claim protocol.
 - [ChatEVM](https://chatevm.abxfs.app) — an onchain chat model running in the EVM.
 - Original bounty: [Build the coolest thing using ChatEVM x poidh](https://poidh.xyz/base/bounty/1601).
+- Source repository: [github.com/luweibot/claim-constellation](https://github.com/luweibot/claim-constellation).

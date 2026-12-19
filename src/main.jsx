@@ -5,7 +5,7 @@ import { BOUNTY_URL, CHAT_EVM, buildModePrompt, buildReplayCalldata, chatOnEther
 import './styles.css';
 
 const APP_NAME = 'POIDH Bureau';
-const REPO_URL = 'https://github.com/luwei/claim-constellation';
+const REPO_URL = 'https://github.com/luweibot/claim-constellation';
 const POIDH_URL = 'https://poidh.xyz/base/bounty/1601';
 const CHATEVM_URL = 'https://chatevm.abxfs.app';
 
